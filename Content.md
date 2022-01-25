@@ -42,7 +42,7 @@ Both codes will result in the same content, `Flushed: :flushed:` and `Guilded: h
 
 ### Images
 
-While they look simple on other platforms, here images require extra attention. Except inside embeds, guilded will only accept and read images from its CDN, so if you provide an external image link to the message, it won't be added.
+Except inside embeds, guilded will only accept and read images from its CDN, so if you provide an external image link to the message, it won't be added to the message, and will simply be ignored.
 
 To overcome this, you have to upload the message to the CDN, using the `client.uploadFile` function.
 
