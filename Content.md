@@ -49,7 +49,7 @@ To overcome this, you have to upload the message to the CDN, using the `client.u
 ```kotlin
 // Uploading a file requires a name, url and type.
 val media = client.uploadFile(
-   name = "guilded.png",
+   name = "google.png",
    url = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png",
    type = DynamicMediaType.ContentMedia
 )
