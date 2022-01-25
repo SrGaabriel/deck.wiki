@@ -1,1 +1,1 @@
-Welcome to the deck wiki!
+Welcome to the deck wiki! This wiki is not yet complete, we plan to add more pages in the future.
