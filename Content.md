@@ -24,11 +24,11 @@ channel.sendContent {
    + paragraph {
        + "Flushed: "
        + reaction(90000067) // 90000067 is the flushed emoji id
-+ "!"
+       + "!"
    }
    + paragraph {
        + "Guilded: "
-+ link("https://www.guilded.gg/")
+       + link("https://www.guilded.gg/")
    }
    // Legacy API
    + reaction(before = "Flushed: ", id = 90000067, after = "!")
@@ -66,9 +66,9 @@ Embeds are simple to use, they have the same parameters as in Discord, and we al
 
 ```kotlin
 channel.sendEmbed {
-title = "Hello, World!"
-description = "Embeds are cool!"
-field("foo", "bar", inline = true)
+    title = "Hello, World!"
+    description = "Embeds are cool!"
+    field("foo", "bar", inline = true)
 }
 ```
 
