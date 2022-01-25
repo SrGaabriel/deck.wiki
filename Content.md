@@ -36,7 +36,7 @@ channel.sendContent {
 }
 ```
 
-Both codes will result in the same content, `Flushed: :flushed:` or `Link: https://www.guilded.gg/`.
+Both codes will result in the same content, `Flushed: :flushed:` and `Guilded: https://www.guilded.gg/`.
 
 **Note:** When using the current API, do not forget to add the unary plus (`+`) before `paragraph {`, otherwise it won't be added to the message.
 
