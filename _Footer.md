@@ -1,0 +1,1 @@
+This wiki only covers Deck's core module, if you find issues with it, please contact my social media (listed [here](https://github.com/SrGaabriel/deck/blob/development/README.md)) or raise an issue.
