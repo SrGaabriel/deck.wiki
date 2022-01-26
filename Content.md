@@ -1,4 +1,4 @@
-Deck's content API is pretty intuitive and idiomatic, but there are a lot of functionalities and options, so here we will go through all of them.
+Deck's content API covers every content type in guilded, on top of being intuitive and idiomatic. Here we will go through all of its options and features, explaining each one in detail with image examples.
 
 ### Plain
 
