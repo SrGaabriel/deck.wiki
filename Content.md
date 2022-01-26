@@ -149,7 +149,7 @@ Lists are still in experimental phase, so if you do find bugs, please raise an i
 
 ### Code blocks
 
-For code blocks, you have two options to attach them to your message. The first one is through a String, where deck will skip/breaking lines according to Kotlin's [List.lines()](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/lines.html) method. The second is by DSL, where you'll be using `unaryPlus()` to add new lines.
+For code blocks, you have two options of attachment. The first one is through a String, where deck will skip/break lines according to Kotlin's [List.lines()](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/lines.html) method. The second is by DSL, where you'll be using `unaryPlus()` to add new lines.
 
 ```kotlin
 channel.sendContent {
