@@ -38,7 +38,7 @@ channel.sendContent {
 
 Both codes will result in the same content, `Flushed: :flushed:` and `Guilded: https://www.guilded.gg/`, skipping a line for each paragraph. And besides the `paragraph` method, you can also use `text`.
 
-The difference between the two is that while `paragraph` build a single paragraph node and adds subnodes to it, `text` will build a `TEXT` node with multiple leaves (which is ideal for adding multiple markdown marks in a single word).
+The difference between the two is that while `paragraph` builds a single `PARAGRAPH`node and adds subnodes to it, `text` will build a `TEXT` node with multiple leaves (which is ideal for adding multiple markdown marks in a single word).
 
 ### Markdown
 
