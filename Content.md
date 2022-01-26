@@ -14,6 +14,8 @@ channel.sendContent {
 
 Another simple alternative would be the method `channel.sendMessage("text")`
 
+![image](https://i.imgur.com/zNO473l.png)
+
 ### Inline
 
 When using emojis or links, there will be times when you won't want to skip a line to attach a new item, and to achieve this goal, we can use the `paragraph` method. Let's take a look at the example below.
@@ -26,7 +28,7 @@ channel.sendContent {
        + reaction(90000067) // 90000067 is the flushed emoji id
        + "!"
    }
-   text {
+   paragraph {
        + "Guilded: "
        + link("https://www.guilded.gg/")
    }
@@ -38,7 +40,9 @@ channel.sendContent {
 
 Both codes will result in the same content, `Flushed: :flushed:` and `Guilded: https://www.guilded.gg/`, skipping a line for each paragraph. And besides the `paragraph` method, you can also use `text`.
 
-The difference between the two is that while `paragraph` builds a single `PARAGRAPH`node and adds subnodes to it, `text` will build a `TEXT` node with multiple leaves (which is ideal for adding multiple markdown marks in a single word).
+The difference between the two is that while `paragraph` builds a single `PARAGRAPH`node and adds subnodes to it, `text` will build a `TEXT` node with multiple leaves (which is ideal for adding multiple markdown marks in a single sentence without creating new paragraphs).
+
+![image](https://i.imgur.com/JviPETt.png)
 
 ### Markdown
 
@@ -56,6 +60,11 @@ channel.sendContent {
     }
 }
 ```
+
+Examples using `paragraph` and `text`, in the same order:
+
+![image](https://i.imgur.com/8qCNDDo.png)
+![image](https://i.imgur.com/59Pv8b8.png)
 
 ### Images
 
@@ -77,6 +86,8 @@ channel.sendContent {
 
 Or if you already have a CDN url, you can just add `+ image(url)`.
 
+![image](https://i.imgur.com/KMQwsrW.png)
+
 ### Embeds
 
 Embeds are simple to use, they have the same parameters as in Discord, and we already have a builder API for them, take a look at the example:
@@ -90,6 +101,8 @@ channel.sendEmbed {
 ```
 
 Here we are using `channel.sendEmbed`, but we can also use `embedBuilder {}` when inside `ContentBuilder` scopes.
+
+![image](https://i.imgur.com/j8JP43b.png)
 
 ### Quotes
 
@@ -106,6 +119,8 @@ channel.sendContent {
     }
 }
 ```
+
+![image](https://i.imgur.com/J38wffX.png)
 
 ### Lists
 
@@ -130,6 +145,8 @@ channel.sendContent {
 
 Lists are still in experimental phase, so if you do find bugs, please raise an issue.
 
+![image](https://i.imgur.com/nOy5XQ3.png)
+
 ### Code blocks
 
 For code blocks, you have two options to attach them to your message. The first one is through a String, where deck will skip/breaking lines according to Kotlin's [List.lines()](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/lines.html) method. The second is by DSL, where you'll be using `unaryPlus()` to add new lines.
@@ -150,3 +167,5 @@ channel.sendContent {
 ```
 
 Both examples produce **EXACTLY** the same result.
+
+![image](https://i.imgur.com/E7km8FK.png)
