@@ -146,6 +146,7 @@ channel.sendContent {
             println("Hello, World!")
         }
     """.trimIndent())
+}
 ```
 
 Both examples produce **EXACTLY** the same result.
