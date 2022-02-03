@@ -73,14 +73,12 @@ There are many ways of adding mentions to your message, and they're all very sim
 ```kotlin
 channel.sendContent {
     // Legacy API
-    + sender
     + user(before = "", id = sender.id, after = "")
-    + channel
     + channel(before = "", id = channel.id, after = "")
-    + roleExample
     + role(before = "", id = roleExample.id, after = "")
+    // Current API
     paragraph {
-        + "Mention example: "
+        + "User mention examples: "
         + sender
         + user(sender)
         + ". Now role mentions: "
@@ -88,11 +86,12 @@ channel.sendContent {
         + role(roleExample.id)
         + ". Finally, channel mentions: "
         + channel
-        + channel(channel)
         + channel(channel.id)
     }
 }
 ```
+
+![image](https://i.imgur.com/Da6maps.png)
 
 ### Images
 
