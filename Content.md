@@ -66,6 +66,34 @@ Examples using `paragraph` and `text`, in the same order:
 ![image](https://i.imgur.com/8qCNDDo.png)
 ![image](https://i.imgur.com/59Pv8b8.png)
 
+### Mentions
+
+There are many ways of adding mentions to your message, and they're all very similar to the previously seen `emoji` and `reaction` API. We support all known mention types in guilded: user, role and channel. Let's take a look at the example below:
+
+```kotlin
+channel.sendContent {
+    // Legacy API
+    + sender
+    + user(before = "", id = sender.id, after = "")
+    + channel
+    + channel(before = "", id = channel.id, after = "")
+    + roleExample
+    + role(before = "", id = roleExample.id, after = "")
+    paragraph {
+        + "Mention example: "
+        + sender
+        + user(sender)
+        + ". Now role mentions: "
+        + roleExample
+        + role(roleExample.id)
+        + ". Finally, channel mentions: "
+        + channel
+        + channel(channel)
+        + channel(channel.id)
+    }
+}
+```
+
 ### Images
 
 Except inside embeds, guilded will only accept and read images from its CDN, so if you provide an external image link to the message, it won't be added to the message, and will simply be ignored.
