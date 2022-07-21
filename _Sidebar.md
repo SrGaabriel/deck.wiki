@@ -1,9 +1,9 @@
-## Setup
+# Setup
 
 * [Home](https://github.com/SrGaabriel/deck/wiki)
 * [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)
 * [Getting Started](https://github.com/SrGaabriel/deck/wiki/Getting-Started)
 
-## Features
+# Features
 
 * [Login](https://github.com/SrGaabriel/deck/wiki/Login)
