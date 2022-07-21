@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.SrGaabriel.deck:deck-core:0.4.1-BOT'
+    implementation 'com.github.SrGaabriel.deck:deck-core:{VERSION_HERE}'
 }
 ```
 
