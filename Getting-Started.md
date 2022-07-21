@@ -40,4 +40,4 @@ dependencies {
 }
 ```
 
-You can replace the {VERSION_HERE) with the latest version (`0.4.1-BOT`), alongside with the module. You can replace `deck-core` (rest + gateway) with `deck-common` (only basic objects), with `deck-rest` (common + rest stuff), with `deck-gateway` (common + gateway stuff), or you can try using different combinations of them.
+You can replace the {VERSION_HERE) with the latest version (`0.4.1-BOT`), alongside the module (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
