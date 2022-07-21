@@ -15,3 +15,5 @@
 # Advanced
 
 [Debugging](https://github.com/SrGaabriel/deck/wiki/Debugging)
+
+[Replaying](https://github.com/SrGaabriel/deck/wiki/Replaying)
