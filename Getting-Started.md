@@ -40,4 +40,4 @@ dependencies {
 }
 ```
 
-You can replace the {VERSION_HERE) with the latest version (`0.5-BOT`), alongside the module (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
+You can replace the {VERSION_HERE) with the latest version (`0.5.1-BOT`), alongside the module (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
