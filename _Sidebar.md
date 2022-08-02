@@ -17,3 +17,7 @@
 [Debugging](https://github.com/SrGaabriel/deck/wiki/Debugging)
 
 [Replaying](https://github.com/SrGaabriel/deck/wiki/Replaying)
+
+# Others
+
+[Libraries / Frameworks](https://github.com/SrGaabriel/deck/wiki/Frameworks---Libraries)
