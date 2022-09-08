@@ -40,4 +40,4 @@ dependencies {
 }
 ```
 
-You can replace `{VERSION_HERE)` with the latest version (`0.6`), alongside the module with another one (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
+You can replace `{VERSION_HERE)` with the latest version (`0.7`), alongside the module with another one (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
