@@ -15,4 +15,4 @@ Done! After the login function call, your bot is now listening to gateway events
 
 ![image](https://user-images.githubusercontent.com/58668092/180230274-4a564a1e-56b7-40a4-84e0-ab994fe04c88.png)
 
-After you've received both these logs, it means your bot has logged in and is ready for events.
+After you've received both these logs, your bot has logged in and is ready for events.
