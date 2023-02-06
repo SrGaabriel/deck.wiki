@@ -2,16 +2,9 @@ To add deck to your project, you're going add the Jitpack repository and then im
 
 #### Maven
 ```xml
-<repositories>
-    <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
-    </repository>
-</repositories>
-
 <dependencies>
     <dependency>
-        <groupId>com.github.SrGaabriel.deck</groupId>
+        <groupId>io.github.srgaabriel.deck</groupId>
         <artifactId>deck-core</artifactId>
         <version>{VERSION_HERE}</version>
     </dependency>
@@ -20,24 +13,16 @@ To add deck to your project, you're going add the Jitpack repository and then im
 
 #### Gradle (Groovy)
 ```groovy
-repositories {
-    maven { url 'https://jitpack.io' }
-}
-
 dependencies {
-    implementation 'com.github.SrGaabriel.deck:deck-core:{VERSION_HERE}'
+    implementation 'io.github.srgaabriel.deck:deck-core:{VERSION_HERE}'
 }
 ```
 
 #### Gradle (Kotlin DSL)
 ```kotlin
-repositories {
-    maven("https://jitpack.io")
-}
-
 dependencies {
-    implementation("com.github.SrGaabriel.deck:deck-core:${VERSION_HERE}")
+    implementation("io.github.srgaabriel.deck:deck-core:${VERSION_HERE}")
 }
 ```
 
-You can replace `{VERSION_HERE)` with the latest version (`0.7`), alongside the module with another one (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
+You can replace `{VERSION_HERE)` with the latest version (`0.8`), alongside the module with another one (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
