@@ -1,4 +1,4 @@
-To listen to events, the only thing you're going to need is a client (`DeckClient`). After you have it, you can just call `.on<NameOfTheEventHere>` and handle the event in any way you would like.
+To listen to events, the only thing you're going to need is a client (`DeckClient`). Then you can just call `.on<NameOfTheEventHere>` and handle the event in any way you would like.
 
 ```kotlin
 client.on<MessageCreateEvent> { // Here you are inside the MessageCreateEvent scope, so you can already handle the event
