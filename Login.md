@@ -1,6 +1,6 @@
 # Set up
 
-After you've implemented the core, to start using deck you're going to create a Kotlin file with a suspend function called `main`. When your program starts, the `main` function will be the first one to be executed.
+After you've implemented the core, to start using deck you to create a Kotlin file with a suspend function called `main`. When your program starts, the `main` function will be the first one to be executed.
 
 There you will create and set up a `DeckClient`:
 
