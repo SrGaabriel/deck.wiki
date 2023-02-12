@@ -1,4 +1,4 @@
-To add deck to your project, you need to have the maven central repository registered, and then implement deck in your dependencies scope:
+To add deck to your project you need to have the maven central repository registered, and then implement deck in your dependencies scope:
 
 #### Maven
 ```xml
