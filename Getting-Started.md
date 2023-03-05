@@ -25,4 +25,5 @@ dependencies {
 }
 ```
 
-You can replace `{VERSION_HERE)` with the latest version (`0.8.11`), alongside the module with another one (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
+You can replace `{VERSION_HERE)` with the latest version ![GitHub release (latest by date)](https://img.shields.io/github/v/release/SrGaabriel/deck?style=social)
+, or the module with another one of your choice (see [Modules](https://github.com/SrGaabriel/deck/wiki/Modules)).
